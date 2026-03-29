@@ -131,6 +131,31 @@ const VARIANTS = {
 		_tmtheme: "https://raw.githubusercontent.com/catppuccin/bat/refs/heads/main/themes/Catppuccin%20Frappe.tmTheme",
 		_tmthemeLicense: "https://raw.githubusercontent.com/catppuccin/bat/refs/heads/main/LICENSE",
 	},
+	"Solarized Dark": {
+		text: "#839496",
+		background: "#002b36",
+
+		primary: "#268bd2",
+		secondary: "#2aa198",
+		tertiary: "#b58900",
+		accent: "#d33682",
+
+		surface: "#073642",
+		surface1: "#0d4453",
+		surface2: "#15576a",
+
+		onSurface: "#586e75",
+		onSurface1: "#657b83",
+		onSurface2: "#93a1a1",
+
+		red: "#dc322f",
+		green: "#859900",
+		blue: "#268bd2",
+		yellow: "#b58900",
+
+    _tmtheme: "https://raw.githubusercontent.com/deplorableword/textmate-solarized/refs/heads/master/Solarized%20(dark).tmTheme",
+		_tmthemeLicense: "https://github.com/deplorableword/textmate-solarized/tree/master?tab=readme-ov-file#license",
+	},
 }
 
 const template = await readFile(join(__dirname, "./template.toml"), "utf8")
